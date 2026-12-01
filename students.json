@@ -1,0 +1,58 @@
+{
+    "S001": {
+        "Name": "Aarav",
+        "age": 23,
+        "course": "Python",
+        "marks": 78,
+        "email": "latty@example.com"
+    },
+    "S002": {
+        "name": "Harry",
+        "age": 25,
+        "email": "harr@gmail.com",
+        "course": "Java",
+        "marks": 97
+    },
+    "S003": {
+        "name": "Carry",
+        "age": 23,
+        "email": "carrot@gmail.com",
+        "course": "English",
+        "marks": 72
+    },
+    "S004": {
+        "name": "Harsh",
+        "age": 22,
+        "email": "harsh@gmail.com",
+        "course": "DSA",
+        "marks": 69
+    },
+    "S005": {
+        "name": "Sagar",
+        "age": 25,
+        "email": "saga@gmail.com",
+        "course": "GenAI",
+        "marks": 80
+    },
+    "S006": {
+        "name": "Rehan",
+        "age": 24,
+        "email": "rehs@gmail.com",
+        "course": "Aiml",
+        "marks": 70
+    },
+    "S009": {
+        "Name": "Farru",
+        "age": 26,
+        "course": "English",
+        "marks": 78,
+        "email": "far12@example.com"
+    },
+    "S010": {
+        "Name": "Kohli",
+        "age": 40,
+        "course": "Spring",
+        "marks": 70,
+        "email": "ko1223@example.com"
+    }
+}
